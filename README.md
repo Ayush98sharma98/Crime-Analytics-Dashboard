@@ -1,7 +1,7 @@
 Objectives of the Crime Analytics Dashboard
 Objective 1: To analyze overall crime trends across time
 
-The first objective of this dashboard is to analyze the overall trend of criminal activities over multiple years. By examining crime data across different time periods, including yearly, monthly, daily, and hourly intervals, the dashboard helps in understanding whether crime rates are increasing, decreasing, or fluctuating over time.
+The first objective of this dashboard is to analyze the overall trend of criminal activities over multiple years. By examining crime data across different time periods, including yearly, monthly, daily, and hourly intervals, the dashboard helps in understanding whether crime rates are increasing, decreasing, or fluctuating over time..
 
 This objective is achieved using line charts and bar charts that display the count of crime incidents by year, month name, day name, and time occurred. Such temporal analysis helps in identifying peak crime periods, seasonal variations, and recurring patterns. For instance, the dashboard reveals higher crime occurrences during certain months or times of the day, such as afternoon and evening hours.
 
